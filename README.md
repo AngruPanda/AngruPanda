@@ -16,3 +16,6 @@
 - Python NLP stack(NLTK, transformers и тд)
 - SQL
 - В данный момент изучаю - MLops, Docker
+
+## Статистика c LeetCode
+<img src="https://leetcode-stats.vercel.app/api?username=angrupanda&theme=dark" alt="LeetCode Stats" />
